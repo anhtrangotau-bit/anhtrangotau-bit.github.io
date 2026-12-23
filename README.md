@@ -1,2 +1,2 @@
-# anhtrangotau.github.io
-My personal website
+# anhtrangotau-bit.github.io
+Learning GitHub is fun.
